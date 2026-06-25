@@ -1,0 +1,6 @@
+{
+  "name": "EuroTransit Logistics Hub",
+  "description": "Avrupa - Türkiye dijital lojistik operasyonları, B2B ortak tır konsolizasyonu ve yapay zeka destekli iade/reroute yönetim platformu.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

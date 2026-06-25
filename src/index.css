@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette matching a luxurious logistics dashboard */
+  --color-logistics-background: #f8fafc;
+  --color-logistics-panel: #ffffff;
+  --color-logistics-panel-light: #f1f5f9;
+  --color-blue-accent: #2563eb;
+  --color-cyan-accent: #0284c7;
+  --color-emerald-accent: #059669;
+  --color-orange-500: #f97316;
+}
+
+/* Base custom styles to make scrollbars nice and clean */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.6);
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.02); }
+}
+
+.pulse-slow {
+  animation: pulse-slow 3s infinite ease-in-out;
+}
+
+/* Bento Theme Main Layout Styles */
+.bento-theme {
+  --color-logistics-background: #f8fafc;
+  --color-logistics-panel: #ffffff;
+  --color-logistics-panel-light: #f1f5f9;
+
+  background-color: #f8fafc !important;
+  color: #334155 !important; /* slate-700 */
+
+  /* Ensure headings are slate-900 */
+  h1, h2, h3, h4, h5, h6 {
+    color: #0f172a !important; /* slate-900 */
+  }
+
+  /* Force background changes for boxes to white bento cards */
+  .bg-logistics-panel {
+    background-color: #ffffff !important;
+    border: 1px solid #e2e8f0 !important; /* slate-200 */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.02) !important;
+    border-radius: 1rem !important; /* 16px */
+  }
+
+  .bg-slate-950, .bg-slate-900, .bg-slate-900\/60, .bg-slate-950\/40, .bg-slate-950\/80 {
+    background-color: #f1f5f9 !important; /* slate-100 */
+    border-color: #cbd5e1 !important;     /* slate-300 */
+    color: #1e293b !important;             /* slate-800 */
+  }
+
+  /* Make tab bars premium light gray */
+  .bg-slate-950\/60 {
+    background-color: #f1f5f9 !important;
+    border-color: #e2e8f0 !important;
+  }
+
+  /* Let modal backgrounds keep high contrast dark transparency, but the modal panel is bright */
+  .fixed.inset-0.bg-slate-950\/80 {
+    background-color: rgba(15, 23, 42, 0.7) !important;
+  }
+  
+  .fixed.inset-0.bg-slate-950\/80 .bg-logistics-panel {
+    background-color: #ffffff !important;
+    color: #1e293b !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  /* Keep table borders nice and clean */
+  table {
+    border-collapse: collapse !important;
+  }
+  
+  thead tr {
+    border-bottom: 2px solid #e2e8f0 !important;
+  }
+  
+  tbody tr {
+    border-bottom: 1px solid #f1f5f9 !important;
+  }
+  
+  tr:hover {
+    background-color: #f8fafc !important;
+  }
+
+  /* Inputs, Selects, textareas for a clean, premium slate finish */
+  input, select, textarea {
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    color: #0f172a !important;
+    border-radius: 0.5rem !important;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: #f97316 !important; /* Focused in orange */
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.15) !important;
+  }
+
+  /* Correct general text white to slate-900, retaining white texts on custom cards/buttons */
+  .text-white:not(button *, .bg-blue-accent *, .bg-orange-500 *, .bg-orange-600 *, .bg-emerald-600 *, .bg-purple-600 *, .bg-indigo-600 *, .bg-red-600 *, button, .badge, [role="badge"], .bg-emerald-500 *) {
+    color: #0f172a !important;
+  }
+
+  .text-slate-350, .text-slate-400, .text-slate-300 {
+    color: #475569 !important; /* text-slate-600 */
+  }
+
+  .text-slate-500 {
+    color: #64748b !important; /* text-slate-500 */
+  }
+
+  /* Borders to thin slate rounded boxes */
+  .border-slate-800, .border-slate-800\/80, .border-slate-800\/65, .border-slate-800\/60, .border-slate-800\/40, .border-slate-850, .border-slate-900, .border-slate-700 {
+    border-color: #e2e8f0 !important; /* slate-200 */
+  }
+  
+  /* Give buttons elegant modern shadows/borders */
+  button {
+    transition: all 0.2s ease-in-out !important;
+  }
+}
+
